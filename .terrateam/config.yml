@@ -1,9 +1,9 @@
 apply_requirements:
   checks:
-  - approved:
-      all_of:
-      - foo
+    approved:
+      count: 1
       enabled: true
-    tag_query: ''
 engine:
   name: tofu
+when_modified:
+  autoapply: true
