@@ -2,7 +2,7 @@ apply_requirements:
   checks:
   - approved:
       all_of:
-      - user:terrateam-test-user02
+      - foo
       enabled: true
     tag_query: ''
 engine:
