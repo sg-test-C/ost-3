@@ -1,4 +1,7 @@
+config_builder:
+  enabled: true
+  script: |
+    #! /usr/bin/env bash
+    echo '{"when_modified": {"prechecks": [{"file_patterns": ["!**"]}]}}'
 engine:
   name: tofu
-when_modified:
-  autoplan: false
