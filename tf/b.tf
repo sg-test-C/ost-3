@@ -1,3 +1,3 @@
 resource "terraform_data" "b" {
-  input = "b"
+  input = "b-touched"
 }
