@@ -1,7 +1,6 @@
-config_builder:
-  enabled: true
-  script: |
-    #! /usr/bin/env bash
-    echo '{"when_modified": {"prechecks": [{"file_patterns": ["!**"]}]}}'
+dirs:
+  marker_terrateam_loses:
+    when_modified:
+      autoplan: false
 engine:
   name: tofu
